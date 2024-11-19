@@ -1,4 +1,4 @@
-# Welcome to the dotvim wiki!
+# Welcome to the CHDSA wiki test!
 
 ### CHDSA Notebooks
 * Here's a link to [[Eli's Notebook|Eli's Notebook]]
